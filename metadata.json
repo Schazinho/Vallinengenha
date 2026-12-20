@@ -1,0 +1,6 @@
+{
+  "name": "Vallim Engenharia",
+  "description": "Aplicativo oficial da Vallim Engenharia: projetos estruturais, cálculo, laudos técnicos com ART, portfólio de obras e orçamento direto com a engenheira responsável.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

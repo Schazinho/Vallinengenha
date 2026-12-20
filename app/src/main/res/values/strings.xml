@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Vallim Engenharia</string>
+    <string name="brand_wordmark">VALLIM</string>
+    <string name="brand_subtitle">ENGENHARIA</string>
+    <string name="direct_contact_label">Atendimento direto</string>
+    <string name="phone_display">(19) 99179-8790</string>
+    <string name="phone_dial">tel:+5519991798790</string>
+    <string name="instagram_handle">@vallimengenharia</string>
+    <string name="instagram_url">https://instagram.com/vallimengenharia</string>
+    <string name="region_campinas">Região de Campinas · SP</string>
+    <string name="coverage_brazil">Projetos em todo o Brasil</string>
+    <string name="engineer_name">Camila Vallim de Melo</string>
+    <string name="engineer_role">Engenheira Civil · Responsável Técnica</string>
+    <string name="engineer_footer_credit">Camila Vallim de Melo · Engenheira Civil</string>
+    <string name="copyright_notice">© 2026 Vallim Engenharia · Todos os direitos reservados</string>
+
+    <string name="nav_home">Início</string>
+    <string name="nav_services">Serviços</string>
+    <string name="nav_portfolio">Obras</string>
+    <string name="nav_quote">Orçamento</string>
+
+    <string name="cta_request_quote">Pedir orçamento</string>
+    <string name="cta_talk_engineer">Falar com a engenheira</string>
+    <string name="cta_how_much">Quanto custa um projeto?</string>
+    <string name="cta_view_portfolio">Ver todas as obras</string>
+    <string name="cta_view_services">Explorar serviços</string>
+    <string name="cta_send_whatsapp">Enviar pelo WhatsApp</string>
+    <string name="cta_save_draft">Salvar rascunho</string>
+    <string name="cta_request_this_service">Solicitar orçamento deste serviço</string>
+    <string name="cta_request_similar">Solicitar projeto semelhante</string>
+    <string name="cta_ask_whatsapp">Tirar dúvida no WhatsApp</string>
+    <string name="cta_call">Ligar agora</string>
+    <string name="cta_copy_phone">Copiar telefone</string>
+    <string name="cta_open_instagram">Ver Instagram</string>
+
+    <string name="hero_eyebrow">EMPRESA DE ENGENHARIA CIVIL · 20 ANOS DE EXPERIÊNCIA</string>
+    <string name="hero_title_prefix">Projeto estrutural, cálculo e laudo com quem assina </string>
+    <string name="hero_title_accent">e responde</string>
+    <string name="hero_title_suffix"> pela sua obra.</string>
+    <string name="hero_description">A Vallim desenvolve projetos estruturais, executivos e de galpões, além de laudos técnicos, para obras comerciais e corporativas. Sempre com ART e atendimento em todo o Brasil.</string>
+
+    <string name="proof_clients">Obras para Mercado Livre, Shopee e Amazon</string>
+    <string name="proof_specialist">Responsável técnica especialista em estruturas</string>
+    <string name="proof_proposal">Proposta fechada por escrito, sem surpresa</string>
+
+    <string name="section_experience_eyebrow">EXPERIÊNCIA COMPROVADA</string>
+    <string name="section_experience_title">Obras que exigem responsabilidade técnica, não o menor preço.</string>
+    <string name="section_experience_subtitle">Nos últimos 5 anos, a Vallim atuou onde a engenharia é obrigação contratual: centros logísticos, indústrias e ambientes comerciais com normas rigorosas de segurança.</string>
+
+    <string name="section_services_eyebrow">ESPECIALIDADES TÉCNICAS</string>
+    <string name="section_services_title">Engenharia completa para obras comerciais e corporativas.</string>
+    <string name="section_services_subtitle">Do cálculo estrutural ao laudo com ART no CREA, cada entrega segue rigorosamente as normas ABNT vigentes.</string>
+
+    <string name="section_process_eyebrow">COMO TRABALHAMOS</string>
+    <string name="section_process_title">Processo transparente do briefing à ART.</string>
+
+    <string name="section_estimator_eyebrow">SIMULADOR REFERENCIAL</string>
+    <string name="section_estimator_title">Quanto custa um projeto?</string>
+    <string name="section_estimator_disclaimer">Valores referenciais de mercado para orientação inicial. O orçamento definitivo é enviado em proposta fechada por escrito após briefing técnico.</string>
+
+    <string name="section_form_title">Solicitar proposta por escrito</string>
+    <string name="section_form_subtitle">Preencha os dados da obra e envie diretamente para a engenheira responsável pelo WhatsApp.</string>
+
+    <string name="section_saved_title">Minhas solicitações</string>
+    <string name="section_saved_empty">Nenhuma solicitação salva ainda. Use o simulador ou envie um pedido acima para manter seu histórico aqui.</string>
+
+    <string name="section_faq_title">Perguntas frequentes</string>
+    <string name="office_summary">Escritório de engenharia para obras comerciais e corporativas: projetos estruturais, laudos técnicos e reformas com responsabilidade técnica.</string>
+
+    <string name="field_name_label">Nome completo *</string>
+    <string name="field_company_label">Empresa (opcional)</string>
+    <string name="field_phone_label">Telefone / WhatsApp *</string>
+    <string name="field_city_label">Cidade / UF *</string>
+    <string name="field_notes_label">Resumo da obra ou necessidade *</string>
+    <string name="field_error_required">Preencha este campo obrigatório.</string>
+    <string name="field_error_phone">Informe um telefone válido com DDD.</string>
+
+    <string name="feedback_draft_saved">Rascunho salvo em Minhas solicitações.</string>
+    <string name="feedback_phone_copied">Telefone (19) 99179-8790 copiado.</string>
+    <string name="feedback_external_error">Não foi possível abrir o aplicativo externo neste dispositivo.</string>
+    <string name="feedback_draft_deleted">Solicitação removida do histórico.</string>
+
+    <string name="cd_brand_logo">Logotipo Vallim Engenharia</string>
+    <string name="cd_logistics_photo">Interior de centro logístico com pilares de concreto e sinalização de segurança amarela</string>
+    <string name="cd_office_photo">Escritório comercial moderno com paredes de tijolo, luminárias pendentes e vegetação</string>
+    <string name="cd_cad_schematic">Esquema técnico estrutural</string>
+    <string name="cd_close_sheet">Fechar detalhes</string>
+    <string name="cd_delete_draft">Excluir solicitação</string>
+    <string name="cd_open_whatsapp">Abrir conversa no WhatsApp</string>
+    <string name="cd_toggle_faq">Expandir ou recolher pergunta</string>
+</resources>
